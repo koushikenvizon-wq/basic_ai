@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Login Page</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="login-container">
+  <h2>Login</h2>
+  <div id="error" class="error-message">Please fill out all fields</div>
+  <form id="loginForm" onsubmit="return validateForm()">
+    <label for="username">Username</label>
+    <input type="text" id="username" name="username" autocomplete="off" />
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" autocomplete="off" />
+    <button type="submit">Log In</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
